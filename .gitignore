@@ -53,3 +53,6 @@ public/_headers
 
 *lock.yaml
 *lock.json
+
+# claude files
+.claude/settings.local.json
